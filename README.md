@@ -1,4 +1,3 @@
-# web_notes
 # Notes App — Full Stack Web Application
 
 A full-stack notes application built with **FastAPI** (Python backend) and **React** (frontend), containerised with **Docker**.
